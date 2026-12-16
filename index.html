@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Rome · 16–20 Feb 2027</title>
+<meta name="description" content="Day-by-day Rome itinerary with map links, tick-off stops, a booking countdown and optional extras.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#f2b04a" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#15100d" media="(prefers-color-scheme: dark)">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Rome">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>html{-webkit-text-size-adjust:100%}img{max-width:100%}[hidden]{display:none!important}</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#15100d);--ink:light-dark(#26180f,#f4ece3);--mute:light-dark(#6c5a4d,#b8a797);--line:light-dark(#ece3da,#33271f);
+--ochre:light-dark(#f2b04a,#3a2a14);--ochreInk:light-dark(#26180f,#ffd79a);
+--red:light-dark(#9e2b1e,#ff9277);--redBg:light-dark(#8f2619,#4a1710);
+--stoneBg:light-dark(#efece8,#211b17);--chip:light-dark(#f7f0e8,#261c16);
+--sky1:light-dark(#ffd98e,#14122a);--sky2:light-dark(#f4a259,#4b2b47);--sun:light-dark(#fff4d6,#f3e6c4);
+--far:light-dark(#ebb17d,#2c2238);--far2:light-dark(#d8946a,#382a44);
+--stone:light-dark(#e3bc8d,#f0b467);--stone2:light-dark(#b78859,#b86f35);--lit:light-dark(#f6dcb3,#ffd892);--hole:light-dark(#5e3b28,#ffe4a8);
+--tree:light-dark(#3a5733,#101a14);--tree2:light-dark(#27401f,#0a120c);--treeLt:light-dark(#5a7c47,#1c2b21);--ground:light-dark(#4a3226,#0c0a09);--trunk:light-dark(#3d2a1f,#0c0a09);
+--heroInk:light-dark(#2a170c,#fff1e2)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,-apple-system,sans-serif;overflow-x:clip;margin:0}
+body::before{content:"";position:fixed;inset:0 0 auto 0;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+h1,h2{font-family:Cinzel,Georgia,serif;line-height:1.05;margin:0}
+h3{font-size:17px;line-height:1.3;margin:0}
+p{margin:0}
+a{color:inherit}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:860px;margin-inline:auto}
+.scroll{overflow-x:auto;display:flex;gap:8px;scrollbar-width:none}.scroll::-webkit-scrollbar{display:none}.scroll a{flex:none}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* hero */
+.hero{position:relative;min-height:clamp(440px,58vh,600px);background:var(--sky1);overflow:hidden;color:var(--heroInk)}
+.hero svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hero .txt{position:relative;padding-block:calc(env(safe-area-inset-top,0px) + clamp(28px,5vw,56px)) 0}
+.hero h1{font-size:clamp(46px,10vw,64px);letter-spacing:.02em}
+.kick{font-weight:600;font-size:17px;margin-bottom:6px}
+.sub{font-size:16px;margin-top:10px;max-width:34ch}
+.count{display:inline-block;margin-top:14px;padding:6px 14px;border-radius:99px;background:var(--heroInk);color:var(--sky1);font-weight:700;font-size:15px}
+.k-s1{stop-color:var(--sky1)}.k-s2{stop-color:var(--sky2)}
+.k-sun{fill:var(--sun)}.k-far{fill:var(--far)}.k-far2{fill:var(--far2)}.k-lit{fill:var(--lit)}.k-hole{fill:var(--hole)}
+.k-st1{stop-color:var(--stone2)}.k-st2{stop-color:var(--stone)}
+.k-tr{fill:var(--tree)}.k-tr2{fill:var(--tree2)}.k-trl{fill:var(--treeLt)}.k-gr{fill:var(--ground)}.k-tk{stroke:var(--trunk);fill:none;stroke-linecap:round}
+
+/* nav */
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line);padding-block:10px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.nav a{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:99px;background:var(--chip);text-decoration:none;font-weight:600;font-size:15px;white-space:nowrap}
+.nav a.today{background:var(--red);color:var(--bg)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+
+/* facts */
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:18px 28px}
+.facts dt{font-size:13px;color:var(--mute);font-weight:600}
+.facts dd{margin:2px 0 0;font-weight:600;line-height:1.35}
+.facts a{text-decoration-color:var(--red);text-underline-offset:3px}
+
+/* days */
+.dh{background:var(--ochre);color:var(--ochreInk)}
+.dh .dd{font-weight:700;font-size:16px;display:flex;gap:10px;align-items:center}
+.dh .now{background:var(--red);color:var(--bg);border-radius:99px;padding:1px 10px;font-size:13px}
+.dh h2{font-size:clamp(32px,6vw,46px);margin:6px 0 8px}
+.dh .dn{font-size:16px}
+.tl{list-style:none;margin:0 auto;padding:0}
+.st{display:grid;grid-template-columns:58px minmax(0,1fr) 44px;gap:4px 12px;padding:16px 0;border-bottom:1px solid var(--line)}
+.st:last-child{border-bottom:0}
+.tm{font-weight:700;font-variant-numeric:tabular-nums;padding-top:1px;color:var(--red)}
+.sb p{color:var(--mute);margin-top:4px}
+.tg{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;align-items:center}
+.pill{font-size:13px;font-weight:600;padding:2px 10px;border-radius:99px;background:var(--chip)}
+.pill.book{background:var(--redBg);color:#fff}
+.pill.marble{background:var(--stoneBg);box-shadow:inset 0 0 0 1px var(--line)}
+.pill.shops{background:var(--ochre);color:var(--ochreInk)}
+.map{font-size:14px;font-weight:700;color:var(--red);text-decoration:none;display:inline-flex;align-items:center;min-height:32px;padding-inline:4px}
+.ck{width:44px;height:44px;border-radius:50%;border:2px solid var(--line);background:transparent;cursor:pointer;position:relative;align-self:start}
+.ck[aria-pressed=true]{background:var(--red);border-color:var(--red)}
+.ck[aria-pressed=true]::after{content:"";position:absolute;left:15px;top:10px;width:9px;height:17px;border:solid #fff;border-width:0 3px 3px 0;transform:rotate(45deg)}
+.st.done h3,.st.done .sb p{opacity:.5}
+.st.done h3{text-decoration:line-through}
+
+/* booking */
+.bkS{background:var(--redBg);color:#fff}
+.bkS h2{font-size:clamp(32px,6vw,46px)}
+.lead{font-size:17px;margin-top:8px;max-width:60ch}
+.bks{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:12px}
+.bk{background:var(--bg);color:var(--ink);border-radius:14px;padding:16px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 16px;align-items:start}
+.bk .w{font-weight:600;color:var(--red);font-size:15px;margin-top:2px}
+.bk p.n{color:var(--mute);margin-top:6px;font-size:15px}
+.bk a{font-weight:700;color:var(--red);font-size:14px;text-decoration:none;display:inline-block;margin-top:8px}
+.bs{display:grid;gap:8px;justify-items:end;text-align:right}
+.stat{font-weight:700;font-size:14px}
+.stat.go{color:var(--red)}
+.bb{min-height:44px;padding:0 14px;border-radius:99px;border:2px solid var(--line);background:transparent;color:var(--ink);font:600 15px Figtree,system-ui,sans-serif;cursor:pointer}
+.bb[aria-pressed=true]{background:var(--red);border-color:var(--red);color:var(--bg)}
+@media(max-width:520px){.bk{grid-template-columns:1fr}.bs{justify-items:start;text-align:left;grid-auto-flow:column;align-items:center;justify-content:space-between}}
+
+.shS h2,.exS h2,.rnS h2{font-size:clamp(30px,5.5vw,42px)}
+.note{margin-top:18px;color:var(--mute);font-size:15px}
+
+/* shops & extras */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px;margin-top:22px}
+.card{border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:6px}
+.card .when{font-size:14px;font-weight:700;color:var(--red)}
+.card p{color:var(--mute);font-size:15px}
+.card .map{margin-top:auto;padding-top:6px}
+.shS{background:var(--bg)}
+.shS .card{border-color:transparent;background:var(--ochre);color:var(--ochreInk)}
+.shS .card p{color:inherit;opacity:.85}.shS .card .when,.shS .card .map{color:inherit}
+.tip{margin-top:18px;padding:14px 16px;border-radius:12px;background:var(--chip);font-size:15px}
+
+/* rain + footer */
+.exS{background:var(--stoneBg)}
+.rain{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:10px}
+.rain li{display:grid;grid-template-columns:52px minmax(0,1fr);gap:12px}
+.rain b{color:var(--red)}
+footer{background:var(--ink);color:var(--bg);font-size:14px}
+footer h3{font-size:15px;margin-bottom:8px}
+footer ul{margin:8px 0 0;padding-left:18px}
+footer a{color:inherit}
+</style>
+</head>
+<body>
+<header class="hero">
+  <svg viewBox="0 0 1200 520" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="k-s1"/><stop offset="1" class="k-s2"/></linearGradient>
+      <linearGradient id="stone" x1="0" y1="0" x2="1" y2="0"><stop offset="0" class="k-st1"/><stop offset="1" class="k-st2"/></linearGradient>
+      <clipPath id="cb"><path id="body" d="M400 470V266Q560 254 700 258V290L770 296V330L880 345V470Z"/></clipPath>
+    </defs>
+    <rect width="1200" height="520" fill="url(#sky)"/>
+    <circle cx="750" cy="228" r="95" class="k-sun" opacity=".25"/>
+    <circle cx="750" cy="228" r="40" class="k-sun"/>
+    <path class="k-far" opacity=".75" d="M0 420C200 395 380 412 520 402C700 388 900 406 1200 392V470H0Z"/>
+    <g class="k-far2">
+      <rect x="110" y="372" width="160" height="40"/><rect x="150" y="330" width="80" height="44"/>
+      <path d="M150 332Q152 268 190 262Q228 268 230 332Z"/><rect x="184" y="244" width="12" height="20"/><rect x="188" y="232" width="4" height="14"/>
+      <rect x="1010" y="350" width="22" height="60"/><path d="M1006 352L1021 330L1036 352Z"/>
+    </g>
+    <path class="k-tk" stroke-width="5" d="M330 472C325 404 338 359 335 322"/>
+    <ellipse class="k-tr2" cx="335" cy="326" rx="58" ry="15"/><ellipse class="k-tr2" cx="305" cy="324" rx="28" ry="10"/>
+    <ellipse class="k-tr" cx="340" cy="319" rx="50" ry="11"/><ellipse class="k-trl" cx="368" cy="318" rx="25" ry="8"/>
+    <ellipse cx="610" cy="476" rx="300" ry="9" fill="#000" opacity=".16"/>
+    <use href="#body" class="k-lit" transform="translate(0 -4)"/>
+    <use href="#body" fill="url(#stone)"/>
+    <g clip-path="url(#cb)">
+      <g class="k-lit" opacity=".7"><rect x="390" y="403" width="500" height="5"/><rect x="390" y="343" width="500" height="5"/><rect x="390" y="283" width="500" height="5"/></g>
+      <g id="arches" class="k-hole"></g>
+    </g>
+    <path class="k-tk" stroke-width="4" d="M790 474C786 420 796 384 793 354"/>
+    <ellipse class="k-tr2" cx="793" cy="358" rx="47" ry="12"/><ellipse class="k-tr2" cx="769" cy="356" rx="22" ry="8"/>
+    <ellipse class="k-tr" cx="797" cy="352" rx="40" ry="9"/><ellipse class="k-trl" cx="820" cy="351" rx="20" ry="6"/>
+    <path class="k-tk" stroke-width="7" d="M960 478C954 388 970 328 966 278"/>
+    <ellipse class="k-tr2" cx="966" cy="284" rx="74" ry="19"/><ellipse class="k-tr2" cx="928" cy="280" rx="36" ry="13"/>
+    <ellipse class="k-tr" cx="972" cy="274" rx="63" ry="14"/><ellipse class="k-trl" cx="1008" cy="272" rx="32" ry="10"/>
+    <path class="k-tk" stroke-width="9" d="M1120 495C1112 373 1134 292 1128 225"/>
+    <ellipse class="k-tr2" cx="1128" cy="233" rx="98" ry="25"/><ellipse class="k-tr2" cx="1078" cy="228" rx="48" ry="17"/>
+    <ellipse class="k-tr" cx="1136" cy="220" rx="82" ry="18"/><ellipse class="k-trl" cx="1183" cy="218" rx="42" ry="13"/>
+    <path class="k-tk" stroke-width="8" d="M70 490C63 377 82 302 77 240"/>
+    <ellipse class="k-tr2" cx="77" cy="247" rx="90" ry="23"/><ellipse class="k-tr2" cx="31" cy="242" rx="44" ry="16"/>
+    <ellipse class="k-tr" cx="84" cy="235" rx="76" ry="17"/><ellipse class="k-trl" cx="128" cy="233" rx="39" ry="12"/>
+    <path class="k-gr" d="M0 468Q300 458 600 470T1200 464V520H0Z"/>
+  </svg>
+  <div class="txt band">
+    <div class="wrap">
+      <p class="kick">Tue 16 – Sat 20 February 2027</p>
+      <h1>Rome</h1>
+      <p class="sub">Briseide Boutique Rooms, Via Merulana 259. Ryanair in and out of Ciampino.</p>
+      <p class="count" id="count">Four nights, three and a half days</p>
+    </div>
+  </div>
+</header>
+
+<nav class="nav" aria-label="Sections"><div class="scroll wrap" id="nav">
+  <a href="#tue">Tue 16</a><a href="#wed">Wed 17</a><a href="#thu">Thu 18</a><a href="#fri">Fri 19</a><a href="#sat">Sat 20</a><a href="#book">Book</a><a href="#shops">Shops</a><a href="#extras">Extras</a><a href="#rain">If it rains</a>
+</div></nav>
+
+<section class="band"><dl class="facts wrap">
+  <div><dt>Hotel</dt><dd><a href="https://www.google.com/maps/search/?api=1&amp;query=Via%20Merulana%20259%2C%20Roma">Via Merulana 259</a><br>In from 2pm, out by 10am</dd></div>
+  <div><dt>Flights</dt><dd>Out Tue 16, land 1pm<br>Back Sat 20, take off 3pm</dd></div>
+  <div><dt>Airport taxi</dt><dd>€40 fixed, either way<br>Say "tariffa fissa"</dd></div>
+  <div><dt>Getting about</dt><dd>Walk, or metro line A from Vittorio Emanuele. Tap a contactless card</dd></div>
+  <div><dt>February</dt><dd>About 13°C by day<br>Sunset about 5:45pm</dd></div>
+</dl></section>
+
+<div id="days"></div>
+
+<section class="band bkS" id="book"><div class="wrap">
+  <h2>What to book, and when</h2>
+  <p class="lead">Tick each one off as we book it. The dates count down on their own.</p>
+  <ul class="bks" id="bks"></ul>
+</div></section>
+
+<section class="band shS" id="shops"><div class="wrap">
+  <h2>Little streets and shops</h2>
+  <p class="lead">Four browsing stops are built into the days, all in late afternoon or early evening.</p>
+  <div class="cards" id="shopcards"></div>
+  <p class="tip">Many small shops close for a long lunch, roughly 1pm to 3:30 or 4pm, then stay open until about 7:30pm. That's why the browsing slots are late in the day.</p>
+</div></section>
+
+<section class="band exS" id="extras"><div class="wrap">
+  <h2>Optional extras</h2>
+  <p class="lead">Add these if we have energy or time left over.</p>
+  <div class="cards" id="excards"></div>
+</div></section>
+
+<section class="band rnS" id="rain"><div class="wrap">
+  <h2>If it rains</h2>
+  <ul class="rain">
+    <li><b>Wed</b><span>Swap the Aventine sunset for the Capitoline Museums, right by the Capitoline Hill.</span></li>
+    <li><b>Fri</b><span>Keep the catacombs, which are underground, but skip the Appian Way walk. See Palazzo Massimo's ancient marbles by Termini instead.</span></li>
+    <li><b>Any</b><span>The Doria Pamphilj Gallery, two minutes from the Pantheon, is a palace full of paintings and an easy hour indoors.</span></li>
+  </ul>
+</div></section>
+
+<footer class="band"><div class="wrap">
+  <h3>Check before we go</h3>
+  <p>Opening times were checked in December 2026. Recheck the week before, especially the catacombs, San Pietro in Vincoli and San Clemente.</p>
+  <ul>
+    <li><a href="https://colosseo.it/en/info/opening-times-and-tickets/">Colosseum: hours and tickets</a></li>
+    <li><a href="https://www.museivaticani.va/content/museivaticani-mobile/en/info/orari-musei-vaticani.html">Vatican Museums: hours and closures</a></li>
+    <li><a href="https://basilicasanclemente.com/eng/opening-hours-and-info/">San Clemente: hours and booking</a></li>
+    <li><a href="https://catacombe.org/en/catacombe-roma">Catacombs of San Sebastiano</a> and <a href="https://www.catacombesancallisto.it/en/orari.php">San Callisto</a></li>
+    <li><a href="https://www.hemenhesap.com/en/ciampino-airport-to-rome-city-centre">Ciampino fixed taxi fare</a></li>
+  </ul>
+</div></footer>
+
+<script>
+{
+const D=[
+{id:'tue',day:'Tuesday 16 Feb',t:'Arrive and first wander',n:'Land at 1pm, then an evening on foot through the old centre.',s:[
+['13:00','Land at Ciampino','The new EU border checks take our fingerprints and a photo the first time. Allow 30–45 minutes.','Ciampino Airport',''],
+['13:45','Taxi to the hotel','Fixed fare of €40 for the car inside the city walls, bags included. Say "tariffa fissa" before we set off. About 30–40 minutes.','',''],
+['14:30','Check in at Briseide','Check-in opens at 2pm.','Via Merulana 259, Roma',''],
+['15:00','Santa Maria Maggiore','Two minutes from the hotel. 5th-century mosaics and Pope Francis\'s tomb.','Basilica di Santa Maria Maggiore','free'],
+['15:45','Through Monti to the Trevi Fountain','About 20 minutes on foot through Monti\'s backstreets.','Trevi Fountain','free'],
+['16:45','Spanish Steps at sunset','Climb to Trinità dei Monti at the top for the view as the sun goes down.','Spanish Steps, Roma','free'],
+['17:45','Via Margutta and Via del Babuino','The artists\' street: galleries, studios and small shops, with Via del Babuino running alongside.','Via Margutta, Roma','shops'],
+['18:30','Pantheon by night, then aperitivo','See it lit up from the piazza, then a spritz nearby.','Pantheon, Roma','free'],
+['20:00','Dinner in Monti','It\'s on the way home, about 20 minutes\' walk. Start with carbonara or cacio e pepe.','Rione Monti, Roma','']]},
+{id:'wed',day:'Wednesday 17 Feb',t:'Ancient Rome',n:'The Colosseum first thing, Michelangelo after lunch, sunset on the Aventine.',s:[
+['08:10','Walk to the Colosseum','About 15 minutes from the hotel.','',''],
+['08:30','Colosseum','First slot of the day, with the arena floor and underground. Bring passports: tickets have our names on them.','Colosseum, Roma','book'],
+['10:30','Roman Forum and Palatine Hill','On the same ticket. Allow about 2½ hours.','Roman Forum','book'],
+['13:00','Long lunch in Monti','We\'ll have earned it after the Forum.','Rione Monti, Roma',''],
+['15:00','Michelangelo\'s Moses','In San Pietro in Vincoli, 5 minutes from Monti. Free. It closes for a long lunch, so don\'t arrive before 3pm.','San Pietro in Vincoli, Roma','marble free'],
+['15:45','Capitoline Hill','The terrace behind the piazza has the classic view over the Forum.','Piazza del Campidoglio','free'],
+['16:45','Aventine Hill at sunset','Peek through the Knights of Malta keyhole, then watch the sun set from the Orange Garden.','Giardino degli Aranci, Roma','free'],
+['19:30','Dinner in Testaccio','Rome\'s old-school food neighbourhood, downhill from the Aventine. A taxi home is about 10 minutes.','Testaccio, Roma','']]},
+{id:'thu',day:'Thursday 18 Feb',t:'Vatican and Trastevere',n:'Early start for the Vatican, then lanes and dinner across the river.',s:[
+['07:20','Metro to the Vatican','Line A from Vittorio Emanuele to Ottaviano, about 15 minutes with no change.','Vittorio Emanuele metro station, Roma',''],
+['08:00','Vatican Museums','Opening slot. The Laocoön and Apollo Belvedere, the Raphael Rooms, then the Sistine Chapel.','Vatican Museums','book marble'],
+['11:30','St Peter\'s Basilica','Michelangelo\'s Pietà is just inside on the right. Then climb the dome for the best view in Rome.','St. Peter\'s Basilica','marble'],
+['13:30','Lunch in Prati','Pizza by the slice.','Prati, Roma',''],
+['15:00','Ponte Sant\'Angelo and Via Giulia','Bernini\'s marble angels line the bridge. Then wander along Via Giulia.','Ponte Sant\'Angelo','marble free'],
+['16:30','Trastevere\'s lanes','Browse before the shops shut: Via della Lungaretta, Via della Scala and Vicolo del Cinque.','Via della Lungaretta, Roma','shops'],
+['19:30','Dinner and drinks in Trastevere','A taxi home is about 15 minutes.','Trastevere, Roma','']]},
+{id:'fri',day:'Friday 19 Feb',t:'Appian Way, pretty streets, Colosseum by night',n:'Underground in the morning, browsing in the afternoon, a floodlit finish.',s:[
+['09:00','Taxi to the Appian Way','About 15 minutes from the hotel.','',''],
+['09:30','Catacombs of San Sebastiano','A guided tour of the underground burial tunnels, about 40–45 minutes. About €10 each.','Catacombe di San Sebastiano, Roma','book'],
+['10:30','Walk or cycle the Appian Way','Original Roman paving, tombs and umbrella pines, out past the Tomb of Caecilia Metella. Bikes are usually for hire along the road.','Mausoleo di Cecilia Metella, Roma',''],
+['12:30','Lunch in the Jewish Ghetto','A taxi back in. February is the start of Roman artichoke season, so order carciofi alla giudia.','Via del Portico d\'Ottavia, Roma',''],
+['14:30','Inside the Pantheon, then Sant\'Ignazio','The Pantheon is about €5 with a timed slot. Sant\'Ignazio\'s dome is painted on a flat ceiling: find the marked spot on the floor to see the trick.','Pantheon, Roma','book'],
+['15:30','Navona and the prettiest little streets','Bernini\'s Four Rivers Fountain, then Via della Pace, Via dei Coronari for antiques, and Via del Governo Vecchio for vintage and boutiques.','Via dei Coronari, Roma','marble shops'],
+['18:00','Monti boutiques','Via del Boschetto and Via dei Serpenti, near the hotel. A short taxi or about 25 minutes\' walk.','Via del Boschetto, Roma','shops'],
+['19:30','Dinner in Monti','Last proper dinner of the trip.','Rione Monti, Roma',''],
+['21:00','The Colosseum lit up','About 10 minutes\' walk from Monti, then 15 minutes home.','Colosseum, Roma','free']]},
+{id:'sat',day:'Saturday 20 Feb',t:'A slow morning near the hotel',n:'Two churches within walking distance, then the airport at noon.',s:[
+['08:30','Check out and breakfast','Check out before 10am and leave the bags at reception. Have a cornetto and cappuccino at a café counter, or a maritozzo.','',''],
+['09:00','San Clemente','A 12th-century church on top of a 4th-century church, on top of a 1st-century Roman house and temple. About 12 minutes\' walk. €10, booking needed.','Basilica di San Clemente, Roma','book'],
+['10:15','St John Lateran','Rome\'s cathedral, 10 minutes on. Huge marble apostles line the nave.','Basilica di San Giovanni in Laterano','marble free'],
+['11:15','Back to the hotel','About 15 minutes up Via Merulana. Collect the bags.','Via Merulana 259, Roma',''],
+['12:00','Taxi to Ciampino','The same €40 fixed fare. The flight is at 3pm, which leaves time for the border checks.','Ciampino Airport','']]}];
+
+const B=[
+{n:'Ryanair online check-in',w:'Both flights',o:'2026-12-18',x:'With paid seats we can check in up to 60 days before. Checking in at the airport costs extra.',u:'https://www.ryanair.com'},
+{n:'Vatican Museums',w:'Thu 18 Feb, 8:00am',o:'2026-12-20',x:'Slots open about 60 days ahead (a third-party estimate). Only book on the official site.',u:'https://tickets.museivaticani.va'},
+{n:'Catacombs of San Sebastiano',w:'Fri 19 Feb, about 9:30am',o:'',x:'Closed Mondays. Check there\'s no winter closure. San Callisto is the backup, open Fridays 9am–12pm.',u:'https://catacombe.org/en/catacombe-roma'},
+{n:'San Clemente excavations',w:'Sat 20 Feb, 9:00am',o:'',x:'Online booking is needed for the underground levels, and daily numbers are capped. €10 each.',u:'https://basilicasanclemente.com/eng/opening-hours-and-info/'},
+{n:'Colosseum, with arena and underground',w:'Wed 17 Feb, 8:30am',o:'2027-01-18',x:'Tickets go on sale exactly 30 days before. Enter our names exactly as they are on our passports.',u:'https://colosseo.it/en/info/opening-times-and-tickets/'},
+{n:'Dinners in Testaccio, Trastevere and Monti',w:'Wed, Thu and Fri evenings',o:'2027-02-02',x:'Popular places fill up in half-term. Book a week or two before.',u:''},
+{n:'Pantheon',w:'Fri 19 Feb, 2:30pm',o:'2027-02-13',x:'About €5. Book a slot a few days before.',u:''}];
+
+
+const S=[
+['Tue, 5:45pm','Via Margutta and Via del Babuino','The artists\' street, near the Spanish Steps. Galleries, studios and small shops.','Via Margutta, Roma'],
+['Thu, 4:30pm','Trastevere','Via della Lungaretta, Via della Scala and Vicolo del Cinque. Artisan and gift shops in ivy-covered lanes.','Via della Scala, Roma'],
+['Fri, 3:30pm','Around Piazza Navona','Via della Pace, Via dei Coronari and Via del Governo Vecchio. Antiques, vintage and boutiques on some of Rome\'s prettiest streets.','Via del Governo Vecchio, Roma'],
+['Fri, 6pm','Monti','Via del Boschetto and Via dei Serpenti. Independent designers, jewellery and vintage, close to the hotel.','Via dei Serpenti, Roma']];
+
+const X=[
+['Wed, with the Capitoline Hill','Vittoriano rooftop','A glass lift up the huge white monument to a 360° view over the city.','Terrazza delle Quadrighe, Vittoriano, Roma'],
+['Tue, 8 minutes from Trevi','Capuchin Crypt','A chapel decorated with the bones of thousands of friars. Strange and memorable.','Capuchin Crypt, Roma'],
+['Any morning or evening','Bernini\'s Ecstasy of St Teresa','Marble at its most dramatic, in Santa Maria della Vittoria. About 15 minutes\' walk from the hotel and free.','Santa Maria della Vittoria, Roma'],
+['Thu, before dinner','Gianicolo at sunset','A 15-minute climb up from Trastevere to the best skyline view in Rome.','Terrazza del Gianicolo, Roma'],
+['Tue, from the Spanish Steps','Villa Borghese and the Pincio','A walk through Rome\'s big park to a terrace above Piazza del Popolo.','Terrazza del Pincio, Roma'],
+['Any spare hour','Quartiere Coppedè','A tiny district of ornate, fairytale buildings. About 15 minutes by taxi.','Piazza Mincio, Roma'],
+['Wed afternoon','Baths of Caracalla','Enormous ruined Roman baths, between the Colosseum and the Aventine.','Terme di Caracalla, Roma'],
+['A rainy morning','Palazzo Massimo','Ancient marble statues and painted Roman rooms, by Termini.','Palazzo Massimo alle Terme, Roma']];
+
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const map=q=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q);
+const get=k=>{try{return localStorage.getItem(k)}catch(e){return null}};
+const put=(k,v)=>{try{v?localStorage.setItem(k,'1'):localStorage.removeItem(k)}catch(e){}};
+const TAG={book:'Book ahead',marble:'Marble',shops:'Shops',free:'Free'};
+const ymd=s=>{const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+const n0=new Date();const today=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate());
+const dayDiff=d=>Math.round((d-today)/864e5);
+const fmt=d=>d.toLocaleDateString('en-GB',{day:'numeric',month:'short'});
+
+const start=new Date(2027,1,16);const dd=dayDiff(start);
+let todayId='';
+const cnt=document.getElementById('count');
+if(dd>1)cnt.textContent=dd+' days to go';
+else if(dd===1)cnt.textContent='Tomorrow';
+else if(dd<=0&&dd>-5){todayId=D[-dd].id;cnt.textContent='Day '+(1-dd)+' of 5'}
+else cnt.textContent='Trip complete';
+
+document.getElementById('days').innerHTML=D.map(d=>`<section class="day" id="${d.id}">
+<div class="dh band"><div class="wrap"><p class="dd">${esc(d.day)}${d.id===todayId?'<span class="now">Today</span>':''}</p><h2>${esc(d.t)}</h2><p class="dn">${esc(d.n)}</p></div></div>
+<div class="band" style="padding-block:8px 24px"><ol class="tl wrap">${d.s.map((s,i)=>{const k='r27:'+d.id+i;const on=get(k)==='1';
+const tags=s[4]?s[4].split(' ').map(t=>`<span class="pill ${t}">${TAG[t]}</span>`).join(''):'';
+const m=s[3]?`<a class="map" href="${map(s[3])}">Map ↗</a>`:'';
+return `<li class="st${on?' done':''}"><span class="tm">${s[0]}</span><div class="sb"><h3>${esc(s[1])}</h3>${s[2]?`<p>${esc(s[2])}</p>`:''}${tags||m?`<div class="tg">${tags}${m}</div>`:''}</div><button class="ck" data-k="${k}" aria-pressed="${on}" aria-label="Mark ${esc(s[1])} as done"></button></li>`}).join('')}</ol></div></section>`).join('');
+
+if(todayId){const a=document.querySelector(`#nav a[href="#${todayId}"]`);if(a)a.classList.add('today')}
+
+const drawB=()=>{document.getElementById('bks').innerHTML=B.map((b,i)=>{const k='r27b:'+i;const on=get(k)==='1';
+let st,go=false;
+if(on)st='Booked';else if(!b.o||dayDiff(ymd(b.o))<=0){st='Book now';go=true}else{const n=dayDiff(ymd(b.o));st='Opens '+fmt(ymd(b.o))+' · '+n+(n===1?' day':' days')}
+return `<li class="bk"><div><h3>${esc(b.n)}</h3><p class="w">${esc(b.w)}</p><p class="n">${esc(b.x)}</p>${b.u?`<a href="${b.u}">Booking site ↗</a>`:''}</div><div class="bs"><span class="stat${go?' go':''}">${st}</span><button class="bb" data-b="${k}" aria-pressed="${on}">${on?'Booked':'Mark booked'}</button></div></li>`}).join('')};
+drawB();
+
+const card=c=>`<div class="card"><span class="when">${esc(c[0])}</span><h3>${esc(c[1])}</h3><p>${esc(c[2])}</p><a class="map" href="${map(c[3])}">Map ↗</a></div>`;
+document.getElementById('shopcards').innerHTML=S.map(card).join('');
+document.getElementById('excards').innerHTML=X.map(card).join('');
+
+document.addEventListener('click',e=>{
+const c=e.target.closest('.ck');
+if(c){const on=c.getAttribute('aria-pressed')!=='true';c.setAttribute('aria-pressed',on);c.closest('.st').classList.toggle('done',on);put(c.dataset.k,on);return}
+const b=e.target.closest('.bb');
+if(b){const on=b.getAttribute('aria-pressed')!=='true';put(b.dataset.b,on);drawB()}
+});
+
+let a='';
+for(let x=412;x<872;x+=36){for(const [y,h] of [[415,52],[353,46],[293,46]])a+=`<path d="M${x} ${y+h}V${y+12}a12 12 0 0 1 24 0V${y+h}Z"/>`;a+=`<rect x="${x+8}" y="266" width="8" height="11"/>`}
+document.getElementById('arches').innerHTML=a;
+}
+</script>
+<script>if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))</script>
+</body>
+</html>
